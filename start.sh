@@ -10,7 +10,7 @@ fi
 
 # Start frontend (Expo)
 # Clear Expo's cached environment so API URL changes reach physical devices.
-frontend_cmd=(npm --prefix frontend run start -- --clear)
+frontend_cmd=(npm --prefix frontend run dev -- --clear)
 
 "${backend_cmd[@]}" &
 backend_pid=$!
